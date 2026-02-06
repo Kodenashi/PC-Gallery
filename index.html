@@ -9,8 +9,21 @@
 </head>
 <div class="image-modal" id="imageModal">
     <span class="close-btn">&times;</span>
-    <img id="modalImage" alt="Enlarged PC Image">
+
+    <button class="nav-btn prev">&#10094;</button>
+    <img id="modalImage" alt="">
+    <button class="nav-btn next">&#10095;</button>
+
+    <div class="caption" id="imageCaption"></div>
 </div>
+<div class="spec-modal" id="specModal">
+    <span class="spec-close">&times;</span>
+    <div class="spec-modal-content">
+        <h3 id="specTitle"></h3>
+        <p id="specDescription"></p>
+    </div>
+</div>
+
 
 <body>
 
@@ -42,42 +55,53 @@
         <section class="specs-section">
             <h2>Specifications</h2>
             <div class="spec-grid">
-                <div class="spec-card">
-                    <span>CPU</span>
-                    <p>AMD Ryzen 5 5600</p>
+                <div class="spec-grid">
+                    <div class="spec-card" data-title="CPU" data-description="AMD Ryzen 5 5600 is a 6 core 12 thread processor based on Zen 3 architecture, offering excellent gaming and multitasking performance with great power efficiency.">
+                        <span>CPU</span>
+                        <p>AMD Ryzen 5 5600</p>
+                    </div>
+
+                    <div class="spec-card" data-title="Motherboard" data-description="ASUS TUF GAMING B550M Plus Wifi II provides strong VRMs, PCIe 4.0 support, built in WiFi, and durability focused components ideal for gaming builds.">
+                        <span>Motherboard</span>
+                        <p>ASUS TUF GAMING B550M Plus Wifi II</p>
+                    </div>
+
+                    <div class="spec-card" data-title="GPU" data-description="Gigabyte RTX 5060 Aero OC delivers modern ray tracing, DLSS support, and strong 1440p gaming performance with an efficient triple fan cooling solution.">
+                        <span>GPU</span>
+                        <p>Gigabyte NVIDIA RTX 5060 Aero OC</p>
+                    </div>
+
+                    <div class="spec-card" data-title="RAM" data-description="T Force Delta RGB 16GB DDR4 3600MHz offers fast memory speeds and clean RGB lighting, ideal for gaming and productivity workloads.">
+                        <span>RAM</span>
+                        <p>T-Force Delta 16GB DDR4 3600MHz</p>
+                    </div>
+
+                    <div class="spec-card" data-title="Storage" data-description="Corsair MP600 Core XT 1TB NVMe SSD delivers fast PCIe Gen4 speeds for quick boot times, faster game loading, and smooth file transfers.">
+                        <span>Storage</span>
+                        <p>Corsair MP600 Core XT 1TB NVMe SSD</p>
+                    </div>
+
+                    <div class="spec-card" data-title="Cooling" data-description="MSI MAG Coreliquid A13 360mm AIO ensures excellent thermal performance with quiet operation and strong cooling headroom for sustained loads.">
+                        <span>Cooling</span>
+                        <p>MSI MAG Coreliquid A13 360mm AIO</p>
+                    </div>
+
+                    <div class="spec-card" data-title="Case" data-description="Coolman Spectra m ATX Case features high airflow design, tempered glass panels, and clean cable management support for modern builds.">
+                        <span>Case</span>
+                        <p>Coolman Spectra m-ATX Case</p>
+                    </div>
+
+                    <div class="spec-card" data-title="Fans" data-description="Jungle Leopard Interstellar V2 RS fans provide vibrant RGB lighting, optimized airflow, and quiet operation for both cooling and aesthetics.">
+                        <span>Fans</span>
+                        <p>Jungle Leopard Interstellar V2 RS</p>
+                    </div>
+
+                    <div class="spec-card" data-title="Power Supply" data-description="Corsair CX650 80 Plus Bronze delivers stable power output, solid efficiency, and reliable protection for mid range gaming systems.">
+                        <span>Power Supply</span>
+                        <p>Corsair CX650 80+ Bronze</p>
+                    </div>
                 </div>
-                <div class="spec-card">
-                    <span>Motherboard</span>
-                    <p>ASUS TUF GAMING B550M Plus Wifi II</p>
-                </div>
-                <div class="spec-card">
-                    <span>GPU</span>
-                    <p>Gigabyte NVIDIA RTX 5060 Aero OC</p>
-                </div>
-                <div class="spec-card">
-                    <span>RAM</span>
-                    <p>T-Force Delta 16GB DDR4 3600MHz</p>
-                </div>
-                <div class="spec-card">
-                    <span>Storage</span>
-                    <p>Corsair MP600 Core XT 1TB NVMe SSD</p>
-                </div>
-                <div class="spec-card">
-                    <span>Cooling</span>
-                    <p>MSI MAG Coreliquid A13 360mm AIO</p>
-                </div>
-                <div class="spec-card">
-                    <span>Case</span>
-                    <p>Coolman Spectra m-ATX Case</p>
-                </div>
-                <div class="spec-card">
-                    <span>Fans</span>
-                    <p>Jungle Leopard Interstellar V2 RS</p>
-                </div>
-                <div class="spec-card">
-                    <span>Power Supply</span>
-                    <p>Corsair CX650 80+ Bronze</p>
-                </div>
+
 
             </div>
         </section>
