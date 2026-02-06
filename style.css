@@ -170,13 +170,28 @@ section h2 {
 }
 
 .image-modal img {
-    max-width: 90%;
-    max-height: 90%;
+    max-width: 88%;
+    max-height: 80%;
     border-radius: 18px;
-    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.9);
-    animation: zoomIn 0.3s ease;
+    box-shadow:
+        0 0 25px rgba(0, 180, 255, 0.6),
+        0 0 45px rgba(143, 91, 255, 0.6),
+        0 30px 80px rgba(0, 0, 0, 0.9);
+    animation: zoomIn 0.35s ease;
 }
 
+/* Caption */
+.caption {
+    position: absolute;
+    bottom: 40px;
+    color: #cbd5e1;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    max-width: 80%;
+}
+
+/* Close Button */
 .close-btn {
     position: absolute;
     top: 30px;
@@ -184,13 +199,40 @@ section h2 {
     font-size: 36px;
     color: #ffffff;
     cursor: pointer;
-    opacity: 0.8;
+    opacity: 0.85;
 }
 
 .close-btn:hover {
     opacity: 1;
 }
 
+/* Navigation Buttons */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 42px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    opacity: 0.7;
+    padding: 10px 16px;
+}
+
+.nav-btn:hover {
+    opacity: 1;
+}
+
+.nav-btn.prev {
+    left: 30px;
+}
+
+.nav-btn.next {
+    right: 30px;
+}
+
+/* Animations */
 @keyframes zoomIn {
     from {
         transform: scale(0.85);
@@ -201,4 +243,81 @@ section h2 {
         transform: scale(1);
         opacity: 1;
     }
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+    .nav-btn {
+        font-size: 32px;
+    }
+
+    .caption {
+        font-size: 14px;
+        bottom: 30px;
+    }
+}
+
+/* Spec Modal */
+.spec-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 15, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 998;
+}
+
+.spec-modal.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.spec-modal-content {
+    max-width: 520px;
+    padding: 40px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+    box-shadow:
+        0 0 25px rgba(0, 180, 255, 0.4),
+        0 0 45px rgba(143, 91, 255, 0.4),
+        0 30px 80px rgba(0, 0, 0, 0.9);
+    animation: zoomIn 0.35s ease;
+    text-align: center;
+}
+
+.spec-modal-content h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 26px;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+.spec-modal-content p {
+    color: #cbd5e1;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* Spec Close Button */
+.spec-close {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 36px;
+    color: #ffffff;
+    cursor: pointer;
+    opacity: 0.85;
+}
+
+.spec-close:hover {
+    opacity: 1;
+}
+
+/* Make cards look clickable */
+.spec-card {
+    cursor: pointer;
 }
